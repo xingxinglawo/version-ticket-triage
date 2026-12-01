@@ -1,0 +1,5 @@
+﻿path,expected_status,actual_status,field,expected_value,actual_value,passed
+/health,200,200,status,ok,ok,True
+/absent,404,404,status,missing,missing,True
+/demo/maintenance,503,503,status,maintenance,maintenance,True
+/version,200,200,version,1.1.0,1.1.0,True
